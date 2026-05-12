@@ -1,0 +1,11 @@
+text,label
+"Urgent: Your account is suspended. Click here to verify.",phishing
+"Meeting scheduled for tomorrow at 10 AM.",safe
+"Congratulations! You won a lottery. Claim now.",phishing
+"Can we reschedule our coffee chat?",safe
+"Action Required: Update your password immediately.",phishing
+"The project report is attached for your review.",safe
+"Your bank account has been compromised. Login here.",phishing
+"Happy birthday! Hope you have a great day.",safe
+"Verify your identity to avoid account deletion.",phishing
+"Are you coming to the office today?",safe
